@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=3584E4&center=true&vCenter=true&random=false&width=650&lines=I+am+Henry+Butler+A+Computer+Science+Student+at+Epic+Campus)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&pause=1000&color=3584E4&center=true&vCenter=true&random=false&width=650&lines=I+am+Henry+Butler+A+Computer+Science+Student+at+Epic+Campus)](https://git.io/typing-svg)
 
                                                  
 
