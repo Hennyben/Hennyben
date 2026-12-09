@@ -1,9 +1,4 @@
- __    __   _______  __       __        ______    __
-|  |  |  | |   ____||  |     |  |      /  __  \  |  |
-|  |__|  | |  |__   |  |     |  |     |  |  |  | |  |
-|   __   | |   __|  |  |     |  |     |  |  |  | |  |
-|  |  |  | |  |____ |  `----.|  `----.|  `--'  | |__|
-|__|  |__| |_______||_______||_______| \______/  (__) I'm Henry Butler
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3584E4&center=true&vCenter=true&random=false&width=650&lines=I+am+Henry+Butler+A+Computer+Science+Student+at+Epic+Campus)](https://git.io/typing-svg)
 
                                                  
 
