@@ -11,7 +11,8 @@ Me = {
 
 ```
 
-
+## What I'm working on:
+I am currently working on a reaction time game on a raspberry pi, A timer will randomly start and stop when a motion sensor detects movement, and a light will give you grade of red yellow or green based off how fast you react.
 
 ## Languages:
 <code><img height="100" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
