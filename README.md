@@ -19,8 +19,8 @@ I am currently working on a reaction time game on a raspberry pi, A timer will r
 
 ## Stats:
 <br/>
-<p align="left">
-  <a href="https://abhigyantrips.dev/">
+
+  <a href="https://Hennyben.dev/">
   <img width="49.5%" src="https://github-readme-stats.vercel.app/api?username=abhigyantrips&show_icons=true&theme=gruvbox&hide_border=true" />
     <img width="49.5%" src="https://github-readme-streak-stats.herokuapp.com/?user=abhigyantrips&theme=gruvbox&hide_border=true" />
   </a>
