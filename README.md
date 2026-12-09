@@ -2,11 +2,11 @@
 
 ## About Me:
 ```python
-Me{
-"Name": Henry Butler
-"Work": Student
-"School": littleton Highschool
-"Hobbies": Football, Lego
+Me = {
+"Name": "Henry_Butler",
+"Work": "Student",
+"School": "littleton_Highschool",
+"Hobbies": ["Football", "Lego"]
 }
 
 ```
