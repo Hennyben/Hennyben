@@ -5,7 +5,7 @@
 Me{
 "Name": Henry Butler
 "Work": Student
-"School": littleton_Highschool
+"School": littleton Highschool
 "Hobbies": Football, Lego
 }
 
